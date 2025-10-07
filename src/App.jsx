@@ -17,7 +17,6 @@ import {
   SiTailwindcss,
   SiTypescript,
 } from "react-icons/si";
-import Feedback from "./Feedback";
 import { TypeAnimation } from "react-type-animation";
 import Projects from ".//Projects";
 import Footer from "./Footer";
@@ -448,12 +447,11 @@ function App() {
         </motion.section>
 
         {/* Spacer between Certifications and Tools */}
-        <div className="h-4sm:h-14"></div>
+        <div className="h-4 sm:h-14"></div>
 
         <Certificates />
 
         <Contact />
-        <Feedback />
       </main>
       <Footer />
     </div>
