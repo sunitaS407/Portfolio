@@ -123,10 +123,10 @@ function App() {
             />
 
             <p className="text-sm text-gray-700 mt-4 leading-relaxed">
-              Creating elegant solutions through code. <br />
-              Currently pursuing my passion in technology as a{" "}
-              <strong>4th year student</strong> at University Institute of
-              Technology, Burdwan.
+              Creating elegant solutions through code. <br />A B.E graduate from
+              University Institute of Technology, Burdwan University, passionate
+              about web development, creative problem-solving, and building
+              responsive, user-friendly applications.
             </p>
 
             {/* Buttons */}
@@ -177,7 +177,7 @@ function App() {
               style={{ zIndex: 0 }}
             />
             <img
-              src="/sunita.jpg"
+              src="/Sunita.jpg"
               alt="Sunita Saha"
               className="relative w-28 h-28 sm:w-56 sm:h-56 rounded-full object-cover border-4 border-b-white shadow-lg z-10"
             />
