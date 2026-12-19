@@ -177,7 +177,7 @@ function App() {
               style={{ zIndex: 0 }}
             />
             <img
-              src="/Sunita.jpg"
+              src="/sunita.jpg"
               alt="Sunita Saha"
               className="relative w-28 h-28 sm:w-56 sm:h-56 rounded-full object-cover border-4 border-b-white shadow-lg z-10"
             />
